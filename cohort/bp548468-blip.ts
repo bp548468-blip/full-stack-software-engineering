@@ -17,7 +17,7 @@ const member: CohortMember = {
 };
 
 function introduce(member: CohortMember): string {
-  return `My name is ${member.name}, I am from ${member.location}, and my goals are ${member.goals.join(", ")}.`;
+  return `My name is ${member.name}, I am from ${member.location}, and my goals are: ${member.goals.join(", ")}.`;
 }
 
 console.log(introduce(member));
